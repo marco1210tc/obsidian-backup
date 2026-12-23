@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal automated backup solution for Obsidian Vaults using Google Drive.">
+  <title>Obsidian Backup</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 820px;
+      margin: 70px auto;
+      padding: 0 24px;
+      line-height: 1.7;
+      color: #263238;
+      background: #fafafa;
+    }
+    h1 { color: #7057c8; }
+    a { color: #7057c8; }
+    .tag {
+      display: inline-block;
+      background: #eee9ff;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <span class="tag">Personal software project</span>
+  <h1>Obsidian Backup</h1>
+
+  <p>
+    A personal automated backup solution designed to
+    preserve Obsidian Vault files using Google Drive.
+  </p>
+
+  <h2>Purpose</h2>
+  <p>
+    Obsidian Backup automates the creation and storage
+    of compressed backups of a locally stored Obsidian Vault.
+  </p>
+
+  <h2>Features</h2>
+  <ul>
+    <li>Local Obsidian Vault compression into ZIP archives.</li>
+    <li>Automated uploads to the user's Google Drive.</li>
+    <li>Scheduled weekly backups.</li>
+    <li>Historical backup retention management.</li>
+    <li>Backup integrity verification.</li>
+  </ul>
+
+  <h2>Data handling</h2>
+  <p>
+    The application runs locally on the user's computer.
+    It uses Google Drive API to upload and manage backup
+    archives in the user's own Google Drive account.
+  </p>
+  <p>
+    The project does not operate a separate server for
+    storing Obsidian Vault contents.
+  </p>
+
+  <h2>Privacy</h2>
+  <p>
+    Access to Google Drive is authorized by the user
+    through Google's OAuth authentication process.
+    OAuth credentials and tokens are managed locally
+    by rclone.
+  </p>
+
+  <p>
+    <a href="privacy.html">Privacy Policy</a>
+  </p>
+
+  <footer>
+    Obsidian Backup · Personal project
+  </footer>
+</body>
+</html>
